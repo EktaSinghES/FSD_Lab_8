@@ -1,0 +1,25 @@
+{
+  "name": "mental-health-express",
+  "version": "1.0.0",
+  "description": "REST API for mental health and wellness resources, built with Express.",
+  "main": "api/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node api/index.js"
+  },
+  "keywords": [
+    "mental health",
+    "wellness",
+    "REST API",
+    "Node.js",
+    "Express",
+    "Vanilla JS",
+    "Tailwind CSS"
+  ],
+  "author": "Ekta Singh (Refactored)",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

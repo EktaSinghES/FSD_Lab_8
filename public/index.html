@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mental Health Resources</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+        
+        font-family: sans-serif;
+        background-color: #eef2ff; 
+        color: #334155;
+    }
+  </style>
+</head>
+<body class="bg-indigo-50 p-6"> 
+  <div class="max-w-3xl mx-auto bg-white shadow-xl rounded-lg p-6">
+    <h1 class="text-2xl font-bold mb-4 text-center text-indigo-700">Explore Mental Health & Wellness Resources</h1> <!-- Updated heading color -->
+
+    <form id="searchForm" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+      
+      <select id="typeFilter" class="border p-2 rounded shadow focus:ring-indigo-500 focus:border-indigo-500 bg-indigo-50">
+        <option value="">Resource Types</option>
+        <option value="Meditation">Meditation</option>
+        <option value="Therapy">Therapy</option>
+        <option value="Workshop">Workshop</option>
+        <option value="Support Group">Support Group</option>
+        <option value="Webinar">Webinar</option>
+        <option value="Self-Help">Self-Help</option>
+        <option value="Physical Activity">Physical Activity</option>
+        <option value="Creative Expression">Creative Expression</option>
+        <option value="Personal Growth">Personal Growth</option>
+        <option value="Relationship Support">Relationship Support</option>
+        <option value="Mental Health Education">Mental Health Education</option>
+      </select>
+
+     
+      <select id="registrationFilter" class="border p-2 rounded shadow focus:ring-indigo-500 focus:border-indigo-500 bg-indigo-50">
+        <option value="">Registration Required?</option>
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+      </select>
+
+
+      <select id="languageSearch" class="border p-2 rounded shadow focus:ring-indigo-500 focus:border-indigo-500 bg-indigo-50">
+        <option value="">Languages</option>
+        <option value="English">English</option>
+        <option value="Spanish">Spanish</option>
+        <option value="French">French</option>
+        <option value="German">German</option>
+        <option value="Portuguese">Portuguese</option>
+        <option value="Hindi">Hindi</option>
+        <option value="Japanese">Japanese</option>
+      </select>
+
+      <button type="submit" class="col-span-1 md:col-span-3 bg-indigo-600 text-white p-2 rounded hover:bg-indigo-700">Search Resources</button>
+    </form>
+
+    <div id="results" class="space-y-4"></div>
+  </div>
+
+  <script src="script.js"></script> 
+</body>
+</html>
